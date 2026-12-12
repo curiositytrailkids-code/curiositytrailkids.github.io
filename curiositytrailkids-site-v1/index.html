@@ -201,6 +201,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  <details><summary>Are the books really free?</summary><p>Yes. Download them and use them at home or in your classroom. Please don't sell them or put them on another website.</p></details>
  <details><summary>Do you collect my child's information?</summary><p>No. There are no accounts or sign-ups, and we don't ask for names or photos of children.</p></details>
  <details><summary>My child is between two age groups. Which should I pick?</summary><p>Try the younger one first. If it feels too easy, move up. You know your child best.</p></details>
+ <section id="finnchat"><h2 style="font-size:1.6rem">Ask Finn a "Why?" question</h2><div id="log" aria-live="polite"></div>
+  <form id="cform"><input id="q" maxlength="200" placeholder="Why is the sky blue?" aria-label="Your question" required><button class="btn" type="submit">Ask</button></form>
+  <p style="font-size:.85rem;margin:8px 0 0">Answers are written by an AI (Claude). Parents, please supervise young children.</p></section>
 </div></section>
 </main>
 
@@ -234,6 +237,19 @@ document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{
 render();
 document.getElementById("yr").textContent=new Date().getFullYear();
 
+// Claude integration: paste your Cloudflare Worker URL here (see README.md). NEVER put an API key in this file.
+const FINN_API="";
+if(FINN_API){
+  const box=document.getElementById("finnchat"),log=document.getElementById("log"),form=document.getElementById("cform"),q=document.getElementById("q"),hist=[];
+  box.style.display="block";
+  const add=(c,t)=>{const d=document.createElement("div");d.className="msg "+c;d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight;return d};
+  add("bot","Hi! I'm Finn. Ask me any “Why?” question!");
+  form.addEventListener("submit",async e=>{e.preventDefault();const t=q.value.trim();if(!t)return;q.value="";add("me",t);hist.push({role:"user",content:t});
+    const w=add("bot","Thinking…");
+    try{const r=await fetch(FINN_API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:hist.slice(-6)})});
+      const d=await r.json();const a=d.reply||"Hmm, I couldn't answer that. Try again!";w.textContent=a;hist.push({role:"assistant",content:a});
+    }catch(_){w.textContent="Oops, something went wrong. Please try again later.";hist.pop()}});
+}
 </script>
 </body>
 </html>

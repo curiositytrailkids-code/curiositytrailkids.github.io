@@ -19,3 +19,8 @@ t (title), d (description), age ("4-6", "6-8" or "8-10"), skill (one of the seve
 img (cover image in images/), pdf (path in pdfs/), size.
 Use lowercase file names with no spaces.
 
+## Optional: "Ask Finn" Claude box
+1. Get an API key at console.anthropic.com (billed separately from a chat subscription; set a low spend limit).
+2. Cloudflare > Workers & Pages > Create Worker > paste worker.js > Deploy.
+3. Worker > Settings > Variables and Secrets > add secret ANTHROPIC_API_KEY.
+4. Paste the worker URL into `FINN_API` in index.html. Never put the key in index.html.
