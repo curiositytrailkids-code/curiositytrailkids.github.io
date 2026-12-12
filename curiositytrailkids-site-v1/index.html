@@ -2,77 +2,49 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Curiosity Trail Kids – Free PDF Learning Books for Ages 4–10</title>
+<title>Curiosity Trail Kids – Free Phonics Book for Ages 4–6</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Free downloadable PDF books for children aged 4 to 10: phonics, counting, exploring, life skills, experiments and stories. Choose by age and skill.">
+<meta name="description" content="Download Sounds & Words, a free 15-page phonics PDF for ages 4 to 6. Learn letter sounds and read small-letter words with Ollie and Finn.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 80'%3E%3Cpath d='M32 4C17 4 8 15 8 28c0 9 5 14 9 19 3 4 4 7 4 11h22c0-4 1-7 4-11 4-5 9-10 9-19C56 15 47 4 32 4z' fill='%23FFC93C' stroke='%232B2A4C' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#2B2A4C;--orange:#FF7A3D;--yellow:#FFC93C;--teal:#2BB6A3;--violet:#7C5CBF;--navy:#1F3A5F;--cream:#FFF8EC;--line:#F0E0C8;
+:root{--ink:#2B2A4C;--orange:#FF7A3D;--yellow:#FFC93C;--teal:#2BB6A3;--violet:#7C5CBF;--cream:#FFF8EC;--line:#F0E0C8;
 --head:"Lilita One","Trebuchet MS",Impact,sans-serif;--body:"Nunito","Trebuchet MS",Verdana,sans-serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font:400 1.05rem/1.6 var(--body)}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 1.08rem/1.6 var(--body)}
 h1,h2,h3{font-family:var(--head);font-weight:400;margin:0}
-a{color:inherit}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
-.logo{display:flex;align-items:center;gap:8px;font:400 1.5rem var(--head);text-decoration:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.logo{display:flex;align-items:center;gap:8px;font:400 1.5rem var(--head);padding:14px 0}
 .logo svg{width:28px;height:35px}.logo b{color:var(--orange);font-weight:400}
-nav a.nl{font-weight:800;text-decoration:none;margin-left:18px}
 .hero{background:var(--yellow);border-bottom:4px solid var(--ink)}
-.hero .wrap{display:grid;grid-template-columns:1fr 280px;gap:24px;align-items:end;padding-top:20px}
-.hero h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.02;margin:20px 0 14px}
-.hero p{font-size:1.2rem;max-width:44ch;margin:0 0 24px}
-.hero .pals{display:flex;align-items:flex-end;gap:0}
-.hero .pals svg:nth-child(1){width:150px}.hero .pals svg:nth-child(2){width:190px;margin-left:-20px}
-.btn{display:inline-block;padding:12px 24px;border-radius:999px;background:var(--orange);color:var(--ink);font:800 1rem var(--body);border:2px solid var(--ink);text-decoration:none;cursor:pointer}
+.hero .wrap{display:grid;grid-template-columns:1fr 300px;gap:20px;align-items:end}
+.hero h1{font-size:clamp(2.3rem,7vw,4rem);line-height:1.04;margin:16px 0 12px}
+.hero p{font-size:1.2rem;max-width:42ch;margin:0 0 24px}
+.pals{display:flex;align-items:flex-end}.pals svg:nth-child(1){width:140px}.pals svg:nth-child(2){width:180px;margin-left:-16px}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;background:var(--orange);color:var(--ink);font:800 1.1rem var(--body);border:3px solid var(--ink);text-decoration:none}
 .btn:hover{transform:translateY(-2px)}
-.btn.w{background:#fff}
 section{padding:46px 0}
-h2{font-size:2rem;margin-bottom:8px}
-.sub{max-width:60ch;margin:0 0 20px}
-.filters{display:flex;flex-direction:column;gap:12px;margin-bottom:24px}
-.fg{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.fg>span{font-weight:800;min-width:60px}
-.chip{border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:999px;padding:6px 16px;font:800 .95rem var(--body);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
-.card{background:#fff;border:3px solid var(--ink);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:var(--line);border-bottom:3px solid var(--ink)}
-.card .in{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card h3{font-size:1.35rem;line-height:1.15}
-.card p{margin:0;font-size:.98rem}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tag{font-weight:800;font-size:.82rem;padding:2px 10px;border-radius:999px;border:2px solid var(--ink)}
-.age-4-6{background:var(--yellow)}.age-6-8{background:var(--teal)}.age-8-10{background:var(--violet);color:#fff}
-.tag.sk{background:#fff}
-.card .btn{margin-top:auto;text-align:center}
-.empty{display:none;padding:30px;border:3px dashed var(--ink);border-radius:20px;background:#fff}
-.soon{background:#fff;border:3px dashed var(--ink)}
-.soon .cover{aspect-ratio:3/4;display:grid;place-items:center;background:var(--line);border-bottom:3px dashed var(--ink)}
-.soon .cover svg{width:55%}
-.ages{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.age{border:3px solid var(--ink);border-radius:20px;padding:20px}
-.age h3{font-size:1.6rem}
-.band{background:var(--navy);color:var(--cream)}
-.band .chars{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
-.band .chars div{text-align:center}.band svg{width:120px;height:130px}
-.band h3{color:var(--yellow)}
-.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:s}
-.how div{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:18px}
-details{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:12px 18px;margin-bottom:10px}
-summary{font-weight:800;cursor:pointer}
-footer{background:var(--ink);color:var(--cream);padding:30px 0;font-size:.95rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
-#finnchat{display:none;margin-top:24px;background:#fff;border:3px solid var(--ink);border-radius:20px;padding:20px}
-#log{max-height:300px;overflow:auto;display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
-.msg{padding:10px 14px;border-radius:14px;max-width:85%;white-space:pre-wrap}.me{align-self:flex-end;background:var(--teal)}.bot{align-self:flex-start;background:var(--line)}
-#cform{display:flex;gap:8px;flex-wrap:wrap}#q{flex:1;min-width:200px;padding:12px 16px;border-radius:999px;border:2px solid var(--ink);font:inherit}
-@media(max-width:720px){.hero .wrap{grid-template-columns:1fr}.hero .pals{justify-content:center}nav a.nl{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+h2{font-size:2rem;margin-bottom:12px}
+.book{display:grid;grid-template-columns:280px 1fr;gap:30px;align-items:center}
+.book img{width:100%;border:3px solid var(--ink);border-radius:18px;display:block}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tag{font-weight:800;font-size:.9rem;padding:3px 14px;border-radius:999px;border:2px solid var(--ink);background:#fff}
+.tag.a{background:var(--yellow)}
+ul{padding-left:1.2em;margin:10px 0 20px}li{margin-bottom:4px}
+.prev{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.prev img{width:100%;border:3px solid var(--ink);border-radius:14px;display:block}
+.prev figcaption{font-weight:800;margin-top:6px}
+figure{margin:0}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.tips div{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:16px 18px}
+.tips h3{font-size:1.2rem;margin-bottom:4px}
+.soon{background:var(--ink);color:var(--cream)}
+.soon h2{color:var(--yellow)}
+footer{padding:24px 0;text-align:center;font-size:.92rem}
+@media(max-width:720px){.hero .wrap,.book{grid-template-columns:1fr}.pals{justify-content:center}.book img{max-width:300px;margin:auto}}
+@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -115,141 +87,62 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
     <path d="M70 108h20l-10 18z" fill="#FFC93C" stroke="#2B2A4C" stroke-width="4" stroke-linejoin="round"/>
     <path d="M40 176l-6 12h20zM120 176l6 12h-20z" fill="#FFC93C" stroke="#2B2A4C" stroke-width="3" stroke-linejoin="round"/>
     <path d="M40 54l40-18 40 18-40 16z" fill="#2B2A4C"/><path d="M120 54v18" stroke="#FFC93C" stroke-width="4"/>
-  </symbol><symbol id="zippy" viewBox="0 0 160 200">
-    <ellipse cx="80" cy="194" rx="46" ry="5" fill="#2B2A4C" opacity=".15"/>
-    <path d="M80 26V10" stroke="#2B2A4C" stroke-width="4"/><circle cx="80" cy="8" r="7" fill="#FFC93C" stroke="#2B2A4C" stroke-width="4"/>
-    <rect x="46" y="100" width="68" height="62" rx="14" fill="#2BB6A3" stroke="#2B2A4C" stroke-width="4"/>
-    <circle cx="80" cy="130" r="10" fill="#FFC93C" stroke="#2B2A4C" stroke-width="4"/>
-    <path d="M46 114c-16 4-22 16-20 30M114 114c16 4 22 16 20 30" fill="none" stroke="#2BB6A3" stroke-width="12" stroke-linecap="round"/>
-    <circle cx="26" cy="146" r="8" fill="#FFF8EC" stroke="#2B2A4C" stroke-width="4"/><circle cx="134" cy="146" r="8" fill="#FFF8EC" stroke="#2B2A4C" stroke-width="4"/>
-    <circle cx="62" cy="176" r="14" fill="#2B2A4C"/><circle cx="98" cy="176" r="14" fill="#2B2A4C"/>
-    <circle cx="62" cy="176" r="5" fill="#FFC93C"/><circle cx="98" cy="176" r="5" fill="#FFC93C"/>
-    <rect x="26" y="26" width="108" height="76" rx="22" fill="#FFF8EC" stroke="#2B2A4C" stroke-width="4"/>
-    <rect x="38" y="38" width="84" height="48" rx="14" fill="#1F3A5F"/>
-    <circle cx="62" cy="58" r="8" fill="#2BB6A3"/><circle cx="98" cy="58" r="8" fill="#2BB6A3"/>
-    <path d="M64 72c10 8 22 8 32 0" fill="none" stroke="#FFC93C" stroke-width="4" stroke-linecap="round"/>
-  </symbol><symbol id="leo" viewBox="0 0 180 200">
-    <ellipse cx="90" cy="194" rx="50" ry="5" fill="#2B2A4C" opacity=".15"/>
-    <path d="M58 118l-18 70 50-16 50 16-18-70z" fill="#E5383B" stroke="#2B2A4C" stroke-width="4" stroke-linejoin="round"/>
-    <ellipse cx="90" cy="150" rx="34" ry="38" fill="#FFC93C" stroke="#2B2A4C" stroke-width="4"/>
-    <ellipse cx="90" cy="158" rx="20" ry="26" fill="#FFF8EC"/>
-    <ellipse cx="72" cy="188" rx="14" ry="7" fill="#D9822B" stroke="#2B2A4C" stroke-width="3"/><ellipse cx="108" cy="188" rx="14" ry="7" fill="#D9822B" stroke="#2B2A4C" stroke-width="3"/>
-    <g fill="#D9822B" stroke="#2B2A4C" stroke-width="4"><circle cx="40" cy="60" r="22"/><circle cx="60" cy="30" r="22"/><circle cx="96" cy="22" r="22"/><circle cx="130" cy="34" r="22"/><circle cx="148" cy="66" r="22"/><circle cx="140" cy="100" r="20"/><circle cx="40" cy="96" r="20"/><circle cx="90" cy="108" r="26"/></g>
-    <circle cx="66" cy="38" r="12" fill="#FFC93C" stroke="#2B2A4C" stroke-width="4"/><circle cx="124" cy="38" r="12" fill="#FFC93C" stroke="#2B2A4C" stroke-width="4"/>
-    <circle cx="90" cy="68" r="42" fill="#FFC93C" stroke="#2B2A4C" stroke-width="4"/>
-    <ellipse cx="90" cy="84" rx="22" ry="16" fill="#FFF8EC"/>
-    <path d="M82 76h16l-8 8z" fill="#2B2A4C" stroke="#2B2A4C" stroke-width="3" stroke-linejoin="round"/>
-    <circle cx="72" cy="62" r="6" fill="#2B2A4C"/><circle cx="108" cy="62" r="6" fill="#2B2A4C"/>
-    <circle cx="74" cy="60" r="2" fill="#fff"/><circle cx="110" cy="60" r="2" fill="#fff"/>
-    <path d="M78 90c8 8 16 8 24 0" fill="none" stroke="#2B2A4C" stroke-width="4" stroke-linecap="round"/>
   </symbol></svg>
 
-<header class="hero">
- <div class="wrap">
-  <div>
-   <nav aria-label="Main">
-    <a class="logo" href="#top"><svg viewBox="0 0 64 80" aria-hidden="true"><use href="#bulb"/></svg>Curiosity <b>Trail</b> Kids</a>
-    <span><a class="nl" href="#books">Books</a><a class="nl" href="#ages">Ages</a><a class="nl" href="#parents">For parents</a></span>
-   </nav>
-   <h1 id="top">Free PDF books that make learning an adventure</h1>
-   <p>Download a book, print it or read it on a tablet. Phonics, counting, exploring, life skills, experiments and stories for ages 4 to 10.</p>
-   <a class="btn" href="#books">Find a book</a>
-  </div>
-  <div class="pals" aria-hidden="true"><svg viewBox="0 0 160 200"><use href="#ollie"/></svg><svg viewBox="0 0 200 240"><use href="#finn"/></svg></div>
+<header class="hero"><div class="wrap">
+ <div>
+  <div class="logo"><svg viewBox="0 0 64 80" aria-hidden="true"><use href="#bulb"/></svg><span>Curiosity <b>Trail</b> Kids</span></div>
+  <h1>Learn to read, one sound at a time</h1>
+  <p>A free phonics book for ages 4 to 6. Download it, print it and read together for 10 minutes a day.</p>
+  <a class="btn" href="sounds-and-words-ages-4-6.pdf" download>Download the free PDF</a>
  </div>
-</header>
+ <div class="pals" aria-hidden="true"><svg viewBox="0 0 160 200"><use href="#ollie"/></svg><svg viewBox="0 0 200 240"><use href="#finn"/></svg></div>
+</div></header>
 
 <main>
-<section id="books"><div class="wrap">
- <h2>Choose a book</h2>
- <p class="sub">Pick your child's age and what they would like to learn. All books are free to download.</p>
- <div class="filters">
-  <div class="fg" role="group" aria-label="Filter by age"><span>Age</span><button class="chip" data-f="age" data-v="all" aria-pressed="true">All</button><button class="chip" data-f="age" data-v="4-6" aria-pressed="false">4–6</button><button class="chip" data-f="age" data-v="6-8" aria-pressed="false">6–8</button><button class="chip" data-f="age" data-v="8-10" aria-pressed="false">8–10</button></div>
-  <div class="fg" role="group" aria-label="Filter by skill"><span>Skill</span><button class="chip" data-f="skill" data-v="all" aria-pressed="true">All</button></div>
- </div>
- <div class="grid" id="grid" aria-live="polite"></div>
- <p class="empty" id="empty">No book here yet, but more are on the way. Try another age or skill.</p>
-</div></section>
-
-<section id="ages"><div class="wrap">
- <h2>What each age group learns</h2>
- <div class="ages" style="margin-top:16px">
-  <div class="age age-4-6"><h3>Ages 4–6</h3><p>First sounds, reading small words, counting to 20, simple stories and kindness.</p></div>
-  <div class="age age-6-8"><h3>Ages 6–8</h3><p>Longer words, counting to 100, first sums, "why" questions and easy experiments.</p></div>
-  <div class="age age-8-10"><h3>Ages 8–10</h3><p>Story writing, bigger numbers, science at home, leadership and teamwork.</p></div>
- </div>
- <p class="sub" style="margin-top:14px">Ages are only a guide. Every child learns at their own speed, so choose what feels fun.</p>
-</div></section>
-
-<section class="band"><div class="wrap">
- <h2>Meet the guides</h2>
- <div class="chars" style="margin-top:16px">
-  <div><svg viewBox="0 0 200 240" role="img" aria-label="Finn the Fox"><use href="#finn"/></svg><h3>Finn the Fox</h3><p>Explorer of the trail</p></div>
-  <div><svg viewBox="0 0 160 200" role="img" aria-label="Ollie the Owl"><use href="#ollie"/></svg><h3>Ollie the Owl</h3><p>Phonics and stories</p></div>
-  <div><svg viewBox="0 0 160 200" role="img" aria-label="Zippy the Robot"><use href="#zippy"/></svg><h3>Zippy the Robot</h3><p>Counting and experiments</p></div>
-  <div><svg viewBox="0 0 180 200" role="img" aria-label="Leo the Lion"><use href="#leo"/></svg><h3>Leo the Lion</h3><p>Life skills and kindness</p></div>
+<section><div class="wrap book">
+ <img src="cover.jpg" alt="Cover of Sounds and Words, a phonics book for ages 4 to 6 with Ollie the owl and Finn the fox">
+ <div>
+  <div class="tags"><span class="tag a">Ages 4–6</span><span class="tag">Phonics</span><span class="tag">15 pages</span></div>
+  <h2>Sounds &amp; Words</h2>
+  <p>Children learn 16 letter sounds, then blend them to read small-letter words, short sentences and a story about Finn the fox.</p>
+  <ul>
+   <li>Letter sounds chart with picture clues</li>
+   <li>Blending practice: s-a-t becomes sat</li>
+   <li>Word pages for a, i and o, with matching and tracing</li>
+   <li>Four sentences and a two-page story</li>
+   <li>A well-done certificate</li>
+  </ul>
+  <a class="btn" href="sounds-and-words-ages-4-6.pdf" download>Download PDF (0.6 MB)</a>
  </div>
 </div></section>
 
-<section id="parents"><div class="wrap">
- <h2>For parents</h2>
- <div class="how" style="margin:16px 0 26px">
-  <div><h3>1. Download</h3><p>Choose a book and tap the download button. Large books take a moment, so use Wi-Fi.</p></div>
-  <div><h3>2. Print or read</h3><p>Print on plain paper, or open the PDF on a tablet or computer.</p></div>
-  <div><h3>3. Play for 10 minutes</h3><p>A little every day works better than a long session. Stop while it is fun.</p></div>
+<section style="padding-top:0"><div class="wrap">
+ <h2>A peek inside</h2>
+ <div class="prev">
+  <figure><img src="preview-3.jpg" alt="Letter sounds chart page" loading="lazy"><figcaption>Letter sounds</figcaption></figure>
+  <figure><img src="preview-5.jpg" alt="Page of words with the short a sound" loading="lazy"><figcaption>Read the a words</figcaption></figure>
+  <figure><img src="preview-12.jpg" alt="Page of four short sentences to read" loading="lazy"><figcaption>Read the sentences</figcaption></figure>
  </div>
- <details><summary>Are the books really free?</summary><p>Yes. Download them and use them at home or in your classroom. Please don't sell them or put them on another website.</p></details>
- <details><summary>Do you collect my child's information?</summary><p>No. There are no accounts or sign-ups, and we don't ask for names or photos of children.</p></details>
- <details><summary>My child is between two age groups. Which should I pick?</summary><p>Try the younger one first. If it feels too easy, move up. You know your child best.</p></details>
- <section id="finnchat"><h2 style="font-size:1.6rem">Ask Finn a "Why?" question</h2><div id="log" aria-live="polite"></div>
-  <form id="cform"><input id="q" maxlength="200" placeholder="Why is the sky blue?" aria-label="Your question" required><button class="btn" type="submit">Ask</button></form>
-  <p style="font-size:.85rem;margin:8px 0 0">Answers are written by an AI (Claude). Parents, please supervise young children.</p></section>
+</div></section>
+
+<section style="background:#fff;border-top:4px solid var(--ink);border-bottom:4px solid var(--ink)"><div class="wrap">
+ <h2>Tips for grown-ups</h2>
+ <div class="tips">
+  <div><h3>10 minutes a day</h3><p>Do one page, then stop while it is still fun.</p></div>
+  <div><h3>Say the sound</h3><p>Say "sss" for s, not "ess". Keep each sound short and clean.</p></div>
+  <div><h3>Blend with a finger</h3><p>Touch each letter, say its sound, then slide them together.</p></div>
+  <div><h3>Cheer the try</h3><p>"Nice try! Let's look again." Ages are only a guide, so go at your child's pace.</p></div>
+ </div>
+</div></section>
+
+<section class="soon"><div class="wrap">
+ <h2>More books are on the way</h2>
+ <p>Counting, exploring, life skills, experiments and stories for ages 4 to 10. Come back soon!</p>
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>© <span id="yr"></span> Curiosity Trail Kids · Free for personal and family use</span><span>Every question lights a bulb.</span></div></footer>
-
-<script>
-const SKILLS=["Phonics","Counting","Exploring","Life Skills","Experiments","Moral Stories","Storytelling"];
-const BOOKS=[
- {t:"Sounds & Words",d:"Learn letter sounds, then read small-letter words, sentences and a short Finn story. 15 pages with tracing and games.",age:"4-6",skill:"Phonics",img:"images/phonics-cover.jpg",pdf:"pdfs/sounds-and-words-ages-4-6.pdf",size:"0.6 MB"},
- {t:"Leadership for Kids",d:"A comic-style book on listening, teamwork, empathy and fair decisions, with a challenge of the day.",age:"8-10",skill:"Life Skills",img:"images/leadership-cover.jpg",pdf:"pdfs/leadership-for-kids.pdf",size:"61 MB"},
- {t:"Encyclopedia of Whys",d:"Travel through 6 worlds with Coco and find out why the heart beats, why we sneeze and more.",age:"6-8",skill:"Exploring",img:"images/encyclopedia-cover.jpg",pdf:"pdfs/encyclopedia-of-whys.pdf",size:"77 MB"}
-];
-const SOON=[["Counting","Zippy"],["Experiments","Zippy"],["Moral Stories","Leo"]];
-const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const state={age:"all",skill:"all"};
-const sg=document.querySelector('[aria-label="Filter by skill"]');
-SKILLS.forEach(s=>sg.insertAdjacentHTML("beforeend",`<button class="chip" data-f="skill" data-v="${s}" aria-pressed="false">${s}</button>`));
-const grid=document.getElementById("grid"),empty=document.getElementById("empty");
-function render(){
-  const ok=b=>(state.age==="all"||b.age===state.age)&&(state.skill==="all"||b.skill===state.skill);
-  const shown=BOOKS.filter(ok);
-  let h=shown.map(b=>`<article class="card"><img src="${b.img}" alt="Cover of ${esc(b.t)}" loading="lazy"><div class="in"><div class="tags"><span class="tag age-${b.age}">Ages ${b.age.replace("-","–")}</span><span class="tag sk">${b.skill}</span></div><h3>${esc(b.t)}</h3><p>${esc(b.d)}</p><a class="btn" href="${b.pdf}" download>Download PDF (${b.size})</a></div></article>`).join("");
-  const soon=SOON.filter(([s])=>state.skill==="all"||state.skill===s);
-  if(state.age==="all") h+=soon.map(([s,g])=>`<article class="card soon"><div class="cover"><svg viewBox="${g==="Leo"?"0 0 180 200":"0 0 160 200"}" aria-hidden="true"><use href="#${g==="Leo"?"leo":"zippy"}"/></svg></div><div class="in"><div class="tags"><span class="tag sk">${s}</span></div><h3>Coming soon</h3><p>A new ${s.toLowerCase()} book with ${g} is on the way.</p></div></article>`).join("");
-  grid.innerHTML=h;empty.style.display=h?"none":"block";
-}
-document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{
-  const f=c.dataset.f;state[f]=c.dataset.v;
-  document.querySelectorAll(`.chip[data-f="${f}"]`).forEach(x=>x.setAttribute("aria-pressed",x===c));render();
-}));
-render();
-document.getElementById("yr").textContent=new Date().getFullYear();
-
-// Claude integration: paste your Cloudflare Worker URL here (see README.md). NEVER put an API key in this file.
-const FINN_API="";
-if(FINN_API){
-  const box=document.getElementById("finnchat"),log=document.getElementById("log"),form=document.getElementById("cform"),q=document.getElementById("q"),hist=[];
-  box.style.display="block";
-  const add=(c,t)=>{const d=document.createElement("div");d.className="msg "+c;d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight;return d};
-  add("bot","Hi! I'm Finn. Ask me any “Why?” question!");
-  form.addEventListener("submit",async e=>{e.preventDefault();const t=q.value.trim();if(!t)return;q.value="";add("me",t);hist.push({role:"user",content:t});
-    const w=add("bot","Thinking…");
-    try{const r=await fetch(FINN_API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:hist.slice(-6)})});
-      const d=await r.json();const a=d.reply||"Hmm, I couldn't answer that. Try again!";w.textContent=a;hist.push({role:"assistant",content:a});
-    }catch(_){w.textContent="Oops, something went wrong. Please try again later.";hist.pop()}});
-}
-</script>
+<footer>© <span id="yr"></span> Curiosity Trail Kids · Free for personal and family use. Please do not sell or re-post the PDF.</footer>
+<script>document.getElementById("yr").textContent=new Date().getFullYear();</script>
 </body>
 </html>
